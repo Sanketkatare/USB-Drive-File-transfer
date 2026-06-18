@@ -290,7 +290,7 @@ class _BackupHomePageState extends State<BackupHomePage> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         _InfoRow(
-          label: 'Detected USB device',
+          label: 'Detected USB devices',
           value:
               _selectedDevice?.displayName ??
               'No external USB storage detected',
