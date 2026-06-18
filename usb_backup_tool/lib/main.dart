@@ -325,7 +325,7 @@ class _BackupHomePageState extends State<BackupHomePage> {
           ),
         if (_devices.length > 1) const SizedBox(height: 12),
         _InfoRow(
-          label: 'Selected backup path',
+          label: 'Selected backup path ',
           value: _backupFolder ?? 'No folder selected',
         ),
         const SizedBox(height: 12),
